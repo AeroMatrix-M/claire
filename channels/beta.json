@@ -1,28 +1,28 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "v0.1.7-beta",
-  "release_url": "https://github.com/AeroMatrix-M/claire/releases/tag/v0.1.7-beta",
+  "version": "v0.1.8-beta",
+  "release_url": "https://github.com/AeroMatrix-M/claire/releases/tag/v0.1.8-beta",
   "installers": {
     "regular": {
-      "url": "https://github.com/AeroMatrix-M/claire/releases/download/v0.1.7-beta/claire-installer-regular.run",
-      "sha256": "c69b1d393f99c10e4f4f44d2ca8b9c74b7e29b9bdb77eefcccc565f23acb0a0d",
-      "size": 707336
+      "url": "https://github.com/AeroMatrix-M/claire/releases/download/v0.1.8-beta/claire-installer-regular.run",
+      "sha256": "05add62b2dfe5d54275fcd9e5ded349ba0399d7b8f64d7f453e88893928cc059",
+      "size": 707348
     },
     "enterprise": {
-      "url": "https://github.com/AeroMatrix-M/claire/releases/download/v0.1.7-beta/claire-installer-enterprise.run",
-      "sha256": "2438fc1dc1d13fbd364d2194d39e5f902b157ed19ca1c08e7a4469e08c9fcdeb",
-      "size": 707347
+      "url": "https://github.com/AeroMatrix-M/claire/releases/download/v0.1.8-beta/claire-installer-enterprise.run",
+      "sha256": "fddbce5fa0c7471acc0b9fce9badad932c6914afdf23ec5b225d489755db9e77",
+      "size": 707362
     }
   },
   "install_sh": {
-    "url": "https://github.com/AeroMatrix-M/claire/releases/download/v0.1.7-beta/install.sh",
-    "sha256": "54c0581a1e1e45fecb0b335eca8e119ed133a83595224eb753e44cc6208dfcf9",
+    "url": "https://github.com/AeroMatrix-M/claire/releases/download/v0.1.8-beta/install.sh",
+    "sha256": "6b3bdcda3e8e451de7dfdcc7e128d9740735b7960d4ef8bd2bc883217c88e682",
     "size": 1735
   },
   "windows_setup": {
-    "url": "https://github.com/AeroMatrix-M/claire/releases/download/v0.1.7-beta/Claire-Setup.exe",
-    "sha256": "0ff53c03f0fb237f663e444d4310c2eff39a24ea9d2c62184b1aea38bfd0a599",
-    "size": 185460
+    "url": "https://github.com/AeroMatrix-M/claire/releases/download/v0.1.8-beta/Claire-Setup.exe",
+    "sha256": "e63dd7911d5a6c258292ff64ad36bbb256d8753bbd634980752cd0bc014240c6",
+    "size": 297682
   }
 }
